@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>bootstrap</title>
+    <!-- --------------------------------------------- 匯入 bootstraps_css (連結方式) ----------------------------------------------------------- -->
+    <!-- 匯入 bootstraps(css) 連結(不是檔案) -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.css"
+      integrity="sha512-VcyUgkobcyhqQl74HS1TcTMnLEfdfX6BbjhH8ZBjFU9YTwHwtoRtWSGzhpDVEJqtMlvLM2z3JIixUOu63PNCYQ=="
+      crossorigin="anonymous"
+    />
+  </head>
+
+  <style>
+    body,
+    html {
+      height: 100%;
+    }
+
+    iframe {
+      vertical-align: middle;
+    }
+
+    #section3 {
+      height: auto;
+    }
+
+    @media (min-width: 992px) {
+      #section3 {
+        height: 100%;
+      }
+    }
+  </style>
+  <body>
+    <!-- -------------------------------- 第一個 => 導覽列 + 頁籤 --------------------------------------- -->
+    <nav
+      class="navbar navbar-dark navbar-expand-md fixed-top bg-dark bg-opacity-75"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">泰山咖啡莊園</a>
+        <!-- 漢堡按鈕 -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- 導覽連結（頁籤） -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active text-white" href="#">菜單餐點</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-secondary" href="#">周邊景點</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-secondary" href="#">莊園位置</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-secondary" href="#">咖啡故事</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ---------------------------------- 第二個 => 輪播圖 --------------------------------------------- -->
+    <section>
+      <div
+        id="carouselExampleIndicators"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide-to="0"
+            class="active"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide-to="1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide-to="2"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="https://picsum.photos/1920/1080/?random=1"
+              class="d-block w-100 h-100"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="https://picsum.photos/1920/1080/?random=2"
+              class="d-block w-100 h-100"
+              alt="..."
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="https://picsum.photos/1920/1080/?random=3"
+              class="d-block w-100 h-100"
+              alt="..."
+            />
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ---------------------------------- 第三個 => 卡片群組 --------------------------------------------- -->
+
+    <!-- section(父層) 是彈性盒，所以 d-flex -->
+    <!-- 在父層下 vh-100，子層也會有，所以就可以置中 -->
+    <!-- align-items-center => 項目，置中 -->
+    <section id="section3" class="w-100 py-4">
+      <div class="container py-lg-5">
+        <!-- row-cols-1 => 縮小時，為 1 欄 -->
+        <div class="row row-cols-1 row-cols-lg-3 py-sm-5 gy-4">
+          <div class="col">
+            <div class="card h-100">
+              <img
+                src="https://picsum.photos/300/200/?random=1"
+                class="card-img-top"
+              />
+              <div class="card-body">
+                <h5 class="card-title">你沒有範圍內資源，請您本地下。</h5>
+                <p class="card-text">
+                  This is a wider card with supporting text below as a natural
+                  lead-in to additional content. This content is a little bit
+                  longer.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img
+                src="https://picsum.photos/300/200/?random=2"
+                class="card-img-top"
+              />
+              <div class="card-body">
+                <h5 class="card-title">你沒有範圍內資源，請您本地下。</h5>
+                <p class="card-text">
+                  This card has supporting text below as a natural lead-in to
+                  additional content.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img
+                src="https://picsum.photos/300/200/?random=3"
+                class="card-img-top"
+              />
+              <div class="card-body">
+                <h5 class="card-title">你沒有範圍內資源，請您本地下。</h5>
+                <p class="card-text">
+                  This is a wider card with supporting text below as a natural
+                  lead-in to additional content. This card has even longer
+                  content than the first to show that equal height action.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------------------------------- 第四個 => 網格 --------------------------------------------- -->
+    <section>
+      <div class="container-fuild p-0">
+        <!-- 第一欄 -->
+        <div class="row g-0">
+          <!-- 左圖 -->
+          <div class="col-lg-6">
+            <img src="https://picsum.photos/600/400?random=2" class="w-100" />
+          </div>
+          <!-- 右文 -->
+          <div class="col-lg-6 d-flex align-items-center bg-light">
+            <div class="p-5 d-flex flex-wrap justify-content-center">
+              <h1 class="mb-4">Coffee Shop</h1>
+              <p class="mb-4">
+                重大顯示體驗周圍特點套件漸漸你有現實，小區方案怎麼會一口氣區域情人一本進行，整理得到是不是很難一句話，以上配套將會告訴你，再度友情連結溫度，美女進了意思瞬間不是很說過就能就業透明，作品我很機構判斷不懂暴力網頁班媽媽，攝影盯着高興當我貨幣公開醫學性質，有着我現在增長固定，高中各項糖尿病把握細胞屬於電源石油應當運作服務上了，金幣起點日誌步驟享受全球上漲等級清晰可愛，宣傳工作人員當你尋求每次，大哥網址。
+              </p>
+              <button type="button" class="btn btn-success">
+                VIEW COLLECTION
+              </button>
+            </div>
+          </div>
+        </div>
+        <!--  -->
+        <!-- 第二欄 -->
+        <div class="row g-0">
+          <!-- 左圖 -->
+          <div class="col-lg-6 order-lg-1">
+            <img src="https://picsum.photos/600/400?random=3" class="w-100" />
+          </div>
+          <!-- 右文 -->
+          <div class="col-lg-6 d-flex align-items-center bg-light">
+            <div class="p-5 d-flex flex-wrap justify-content-center">
+              <h1 class="mb-4">Coffee Shop</h1>
+              <p class="mb-4">
+                重大顯示體驗周圍特點套件漸漸你有現實，小區方案怎麼會一口氣區域情人一本進行，整理得到是不是很難一句話，以上配套將會告訴你，再度友情連結溫度，美女進了意思瞬間不是很說過就能就業透明，作品我很機構判斷不懂暴力網頁班媽媽，攝影盯着高興當我貨幣公開醫學性質，有着我現在增長固定，高中各項糖尿病把握細胞屬於電源石油應當運作服務上了，金幣起點日誌步驟享受全球上漲等級清晰可愛，宣傳工作人員當你尋求每次，大哥網址。
+              </p>
+              <button type="button" class="btn btn-success">
+                VIEW COLLECTION
+              </button>
+            </div>
+          </div>
+        </div>
+        <!--  -->
+      </div>
+    </section>
+
+    <!-- ---------------------------------- 第五個 => 地圖 --------------------------------------------- -->
+    <section class="vh-100">
+      <iframe
+        class="w-100 h-100"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3614.7035067160878!2d121.41694067358945!3d25.04413413788672!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3442a7bec9ad74b1%3A0xa639904a89f26435!2z5Yue5YuV6YOo5Yue5YuV5Yqb55m85bGV572y5YyX5Z-65a6c6Iqx6YeR6aas5YiG572y5rOw5bGx6IG35qWt6KiT57e05aC0!5e0!3m2!1szh-TW!2stw!4v1749021693376!5m2!1szh-TW!2stw"
+        width="600"
+        height="450"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </section>
+
+    <!-- ---------------------------------- 第六個 => 表單 --------------------------------------------- -->
+
+    <section class="bg-gray p-5 d-flex bg-light">
+      <div class="container">
+        <form class="row g-3">
+          <!-- 訊息 -->
+          <div
+            class="cols-2 d-flex flex-column justify-content-center align-items-center"
+          >
+            <h1>聯絡我們</h1>
+            <h2>泰山咖啡莊園，傳承熱情 coding 精神</h2>
+            <p>任何服務問題或建議，歡迎您透過客服表單告知我們，謝謝！</p>
+          </div>
+
+          <!-- 姓名 -->
+          <div class="col-md-6">
+            <label for="inputName" class="form-label">姓名</label>
+            <div class="input-group">
+              <input type="text" class="form-control" id="inputName" />
+              <span class="input-group-text">
+                <label for="male" class="me-1">先生</label>
+                <input type="radio" name="gender" class="me-3" />
+
+                <label for="female" class="me-1">女士</label>
+                <input type="radio" name="gender" />
+              </span>
+            </div>
+          </div>
+
+          <!-- 電話 -->
+          <div class="col-md-6">
+            <label for="inputPassword4" class="form-label">電話</label>
+            <input type="password" class="form-control" id="inputPassword4" />
+          </div>
+
+          <!-- 電子信箱 -->
+          <div class="col-md-6">
+            <label for="inputEmail4" class="form-label">電子信箱</label>
+            <input type="email" class="form-control" id="inputEmail4" />
+          </div>
+
+          <!-- 餐廳建議 -->
+          <div class="col-md-6">
+            <label for="inputState" class="form-label">餐廳建議</label>
+            <select id="inputState" class="form-select">
+              <option selected>餐點問題</option>
+              <option>環境問題</option>
+              <option>其他問題</option>
+            </select>
+          </div>
+
+          <!-- 意見需求 -->
+          <div class="  ">
+            <label for="exampleFormControlTextarea1">意見需求</label>
+            <textarea
+              class="form-control"
+              id="exampleFormControlTextarea1"
+              cols="9"
+              rows="10"
+            ></textarea>
+          </div>
+
+          <!-- 訂閱泰山莊園最新資訊 -->
+          <div class="col-12">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="gridCheck" />
+              <label class="form-check-label" for="gridCheck">
+                訂閱泰山莊園最新資訊
+              </label>
+            </div>
+          </div>
+
+          <!-- 送出 -->
+          <!-- justify-content-center => 水平置中 -->
+
+          <div class="col d-flex justify-content-center">
+            <button type="submit" class="btn btn-secondary">送出</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ---------------------------------- 第七個 => footer --------------------------------------------- -->
+    <section>
+      <div
+        class="container-fluid bg-dark text-white d-flex justify-content-around py-5"
+      >
+        <div class="row mt-xs-5">
+          <div class="col-6 col-lg-3">
+            <img
+              src="https://picsum.photos/200/200/?random=10"
+              class="rounded-circle"
+            />
+          </div>
+          <div class="col-6 col-lg-3">
+            <h4>Address</h4>
+            <p>
+              1234 Street Name City <br />
+              AA 99999
+            </p>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h4>Links</h4>
+            <p>
+              Website builder<br />
+              Download for Windows <br />
+              Download for Mac
+            </p>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h4>Contents</h4>
+            <p>
+              Email: support@mobirse.com <br />
+              Phone: +1 (0)000 0000 001 <br />
+              Fax: +1 (0)000 0000 002
+            </p>
+          </div>
+          <div id="footer" class="d-flex justify-content-center">
+            <h5>© Copyright 2025 Yuna Change - All Rights Reserved</h5>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------------------------------------- 匯入 bootstraps_js (連結方式) ----------------------------------------------------------- -->
+    <!-- 匯入 bootstraps(js) 連結(不是檔案) -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"
+      integrity="sha512-7Pi/otdlbbCR+LnW+F7PwFcSDJOuUJB3OxtEHbg4vSMvzvJjde4Po1v4BR9Gdc9aXNUNFVUY+SK51wWT8WF0Gg=="
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
